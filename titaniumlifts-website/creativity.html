@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Workout of the Day</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <div id="content">
+            <!-- Header with logo and tagline -->
+            <header>
+                <a href="index.html"><img class="logo-img" src="images/1.png" alt="TLFC LOGO"></a>
+            </header>
+            <!-- Navigation Bar with links to other pages -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a href="register.html">Membership Registration</a></li>
+                    <li><a class="active" href="creativity.html" target='_blank' rel='noopener'>WOTD</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main content area with workout of the day generator -->
+            <main>
+                <div id="wotd-random">
+                    <img src="images/workout-image.jpg" alt="Workout Image">
+                    <h1>Workout Generator</h1>
+                    <p>When you click this button, two random workouts will be selected for you to complete during your gym session today!</p>
+                    <button type="button" id="generate">Random Workout</button>
+                    <p id="wotdText">Your first workout will appear here.</p>
+                    <p id="wotdInfo">Your second workout will appear here.</p>
+                </div>
+            </main>
+
+            <footer>
+                <!-- Image credits -->
+                <p class="credits">Workout Image by
+                <a href="https://unsplash.com/photos/man-in-black-t-shirt-and-black-shorts-running-on-road-during-daytime-J154nEkpzlQ" target="_blank" rel="noopener">Gabin Vallet</a> on Unsplash (Unsplash License).</p>
+                <p>&copy; Copyright 2026. All Rights Reserved.</p>
+                <p><a href="mailto:power@titaniumlifts.com">power@titaniumlifts.com</a></p>
+            </footer>
+
+        </div>
+    </body>
+</html>

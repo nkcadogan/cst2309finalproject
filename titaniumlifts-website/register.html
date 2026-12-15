@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Membership Registration</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="favicon.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <div id="content">
+            <!-- Header with logo and tagline -->
+            <header>
+                <a href="index.html"><img class="logo-img" src="images/1.png" alt="TLFC LOGO"></a>
+            </header>
+            <!-- Navigation Bar with links to other pages -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a class="active" href="register.html">Membership Registration</a></li>
+                    <li><a href="creativity.html" target='_blank' rel='noopener'>WOTD</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main content area with membership form and plan detail table -->
+            <main>
+                <div class="mobile">
+                    <h1>Membership Plan Details</h1>
+                    <h2>Basic</h2>
+                    <p>$20/month</p>
+                    <p>Locker & shower access + 1 intro class/month.</p>
+                    <p>Must first be a member for 2 months then you can cancel month to month. 
+                        $40 fee if cancelled before the end of the 2-month period. 
+                        $10 regular termination fee. Must be cancelled at least 3 weeks before billing date.
+                    </p>
+                    <h2>Standard</h2>
+                    <p>$45/month</p>
+                    <p>Free standard classes + 2 guests/month.</p>
+                    <p>Month to month cancellation, no minimum term. $5 termination fee. 
+                        Must be cancelled 2 weeks before billing date.
+                    </p>
+                    <h2>Premium</h2>
+                    <p>$80/month</p>
+                    <p>Standard + 24/7 access, recovery amenities(sauna, massages, etc.), 10% off drinks and 2 additional guests/month.</p>
+                    <p>Month to month commitment, no minimum term. No termination fee. Can be cancelled 1 week before billing date. 
+                        25% off membership renewal if done within 10 days of cancellation.
+                    </p>
+                    <h2>Titanium</h2>
+                    <p>$120/month</p>
+                    <p>Premium + VIP lounge access, 2 free perrsonal training seesions/month, 15% off drinks and 1 additional guest/month.</p>
+                    <p>Can be cancelled anytime, with no minimum term. No termination fee. 50% off membership renewal if done within 
+                        20 days of cancellation.
+                    </p>
+                </div>
+
+                <!-- Registration Form -->
+                <div id="form">
+
+                    <h2>Register to Become a Member Today!</h2>
+
+                    <form class="form-grid" id="registration" novalidate>
+
+                        <fieldset>
+                            <legend>Personal Info</legend>
+                            <label for="fName">First Name:</label>
+                            <input type="text" name="fName" id="fName" placeholder="Enter your first name" required>
+                            <span id="fname-error" class="error-msg"></span>
+
+                            <label for="lName">Last Name:</label>
+                            <input type="text" name="lName" id="lName" placeholder="Enter your last name" required>
+                            <span id="lname-error" class="error-msg"></span>
+
+                            <label for="email">Email:</label>
+                            <input type="email" name="email" id="email" placeholder="Enter your email address" required>
+                            <span id="email-error" class="error-msg"></span>
+
+                            <label for="phone">Phone:</label>
+                            <input type="tel" name="phone" id="phone" placeholder="Enter your phone number" required>
+                            <span id="phone-error" class="error-msg"></span>
+
+                            <label for="age">Age:</label>
+                            <input type="number" name="age" id="age" placeholder="Between 16 and 99" required>
+                            <span id="age-error" class="error-msg"></span>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Membership Details</legend>
+                            <label for="plan">Membership Plan:</label>
+                            <select name="plans" id="plan" required>
+                                <option value="">-- Please select an option --</option>
+                                <option value="basic">Basic</option>
+                                <option value="standard">Standard</option>
+                                <option value="premium">Premium</option>
+                                <option value="titanium">Titanium</option>
+                            </select>
+                            <span id="plan-error" class="error-msg"></span>
+                            
+                            <label for="goals">Your Fitness Goals:</label>
+                            <textarea id="goals" name="goals" rows="6" cols="40" placeholder="Enter your fitness goals" required></textarea>
+                            <span id="goals-error" class="error-msg"></span>
+
+                            <label for="start">Start Date:</label>
+                            <input type="date" name="start" id="start" required>
+                            <span id="date-error" class="error-msg"></span>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Emergency Contact</legend>
+                            <label for="eName">First Name: </label>
+                            <input type="text" name="eName" id="eName" placeholder="Enter their first name" required>
+                            <span id="ename-error" class="error-msg"></span>
+
+                            <label for="jName">Last Name:</label>
+                            <input type="text" name="jName" id="jName" placeholder="Enter their last name" required>
+                            <span id="jname-error" class="error-msg"></span>
+
+                            <label for="ePhone">Phone:</label>
+                            <input type="tel" name="ePhone" id="ePhone" placeholder="Enter their phone number" required>
+                            <span id="ephone-error" class="error-msg"></span>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Do you agree to our membership plan terms?</legend>
+                            <label for="agree">
+                                <input type="checkbox" name="pass" 
+                                id="agree" value="Yes" required>Yes
+                            </label>
+                            <span id="agree-error" class="error-msg"></span>
+                        </fieldset>
+
+                        <input type="submit" id="submit" value="Sign Up" class="btn">
+                    </form>
+                </div>
+
+                <div class="tablet-desktop">
+                    <!-- Plan Table -->
+                    <table>
+                        <caption>Membership Plan Details</caption>
+                        <tr>
+                            <th>Membership Plan</th>
+                            <th>Monthly Price</th>
+                            <th>Benefits</th>
+                            <th>Cancellation Policy</th>
+                        </tr>
+                        <tr>
+                            <td>Basic</td>
+                            <td>$20</td>
+                            <td>Locker & shower access.</td>
+                            <td>Initial 2-month membership period. $40 early cancellaton fee.
+                                Must be cancelled at least 3 weeks before billing date.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Standard</td>
+                            <td>$45</td>
+                            <td>Free standard classes + 2 guests/month.</td>
+                            <td>No minimum term. Must be cancelled 2 weeks before billing date.</td>
+                        </tr>
+                        <tr>
+                            <td>Premium</td>
+                            <td>$80</td>
+                            <td>Standard + sauna, massages, etc. 10% off drinks and 2 additional guests/month.</td>
+                            <td>Can be cancelled 1 week before billing date. 25% off membership renewal if done within 10 days of cancellation.</td>
+                        </tr>
+                        <tr>
+                            <td>Titanium</td>
+                            <td>$120</td>
+                            <td>Premium + VIP lounge access.</td>
+                            <td>Can be cancelled anytime. 50% off membership renewal if done within 20 days of cancellation.</td>
+                        </tr>
+                    </table>
+                    <!-- Workout Image -->
+                    <figure class="frame">
+                        <img src="images/titaniumwork.jpg" alt="Titanium Lifts Motivation">
+                        <fig-caption>Come Put In That Work</fig-caption>
+                    </figure>
+                </div>
+            </main>
+
+            <footer>
+                <!-- Image credits -->
+                <p class="credits">Workout Image by
+                <a href="https://unsplash.com/photos/man-in-gray-tank-top-doing-exercise-holding-weight-inside-gym-OgfQZQzZ050" target="_blank" rel="noopener">Sven Mieke</a> on Unsplash (Unsplash License).</p>
+                <p>&copy; Copyright 2026. All Rights Reserved.</p>
+                <p><a href="mailto:power@titaniumlifts.com">power@titaniumlifts.com</a></p>
+            </footer>
+
+        </div>
+    </body>
+</html>

@@ -1,0 +1,441 @@
+/* Nkosi Cadogan */
+/* December 12 2026 */
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, div, img, ul, figure, fig-caption, section, article, aside {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for body and images */
+body {
+    background-color: #000;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Style rules for mobile viewport */
+
+/*Style rules for header */
+header {
+    top: 0;
+    background-color: #000;
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+header h1 {
+    color: white;
+}
+
+/* Style rules for navigation area */
+nav {
+    padding: 1%;
+    margin-bottom: 1%;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    font-size: 1.5em;
+    font-family: 'Montseratt', sans-serif;
+    font-weight: bold;
+}
+
+nav li:first-child {
+    border-top: none;
+}
+
+nav li a {
+    display: block;
+    color: #fff;
+    padding: 0.5em 1em;
+    text-decoration: none;
+}
+
+.frame {
+    clear: left;
+    font-size: 1.5em;
+    font-weight: bold;
+    font-family: 'Fjalla One', sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Show mobile class, hide tablet-desktop class */
+.mobile {
+    display: block;
+}
+
+.tablet-desktop {
+    display: none;
+}
+
+/* Style rule for main content area */
+main {
+    font-family: 'Fjalla One', sans-serif;
+    background-color: #ffffff;
+    padding: 2%;
+    color: #000000;
+}
+
+#gym-story {
+    text-align: center;
+}
+
+article {
+    color: rgb(255, 251, 21);
+    padding: 2%;
+    border: 1px solid white;
+    border-radius: 30px 30px 30px;
+    margin-bottom: 2%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 15px;
+}
+
+article h2 {
+    text-align: center;
+}
+
+article:nth-of-type(odd) {
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 10px rgb(36, 36, 36);
+    background-color:rgb(104, 104, 104);
+}
+
+dt {
+    font-style: italic;
+    text-align: center;
+}
+
+.train {
+    position: relative;
+    max-width: 400px;
+    margin: 2% auto;
+    margin-bottom: 2%;
+}
+
+.pic-text {
+    position: absolute;
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    width: 100%;
+    padding: 20px;
+    bottom: 0;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#contact {
+    margin-top: 2%;
+    text-align: center;
+}
+
+.map {
+    width: 95%;
+    height: 50%;
+}
+
+#form {
+    margin-top: 2%;
+    background-color: #cecece;
+    padding: 2%;
+    border-radius: 25px 25px 25px;
+    margin-bottom: 2%;
+}
+
+#form h2 {
+    text-align: center;
+    color:hsl(59, 100%, 55%);
+    text-shadow: 2px 2px 6px rgb(70, 70, 70);
+}
+
+/*Style rules for form elements */
+fieldset, input, select, textarea {
+    margin-bottom: 2%;
+}
+
+fieldset legend {
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+label {
+    display: block;
+    padding-top: 3%;
+}
+
+form #submit {
+    margin: 0 auto;
+    border: 0.5px solid #000;
+    display: block;
+    padding: 1%;
+    background-color: hsl(0, 0%, 0%);
+    font-size: 1em;
+    font-weight: bold;
+    color: rgb(255, 241, 51);
+    text-shadow: 2px 2px 8px rgb(247, 255, 132);
+    border-radius: 25px 25px 25px;
+}
+
+.error-msg {
+    text-shadow: 2px 2px 7px rgb(78, 78, 78);
+}
+
+#wotd-random {
+    text-align: center;
+}
+
+#wotd-random img {
+    margin-bottom: 2%;
+}
+
+#generate {
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgb(75, 75, 75);
+    color: white;
+    font-size: 1.5em;
+    padding: 15px 30px;
+    background-color: yellow;
+    border: 0;
+    border-radius: 25px 25px 25px;
+    cursor: pointer;
+    box-shadow: 2px 2px 6px grey;
+}
+
+footer {
+    background-color: #d3d2d2;
+    text-align: center;
+    padding-top: 0.5%;
+    padding-bottom: 1%;
+}
+
+footer p {
+    font-style: italic;
+}
+
+footer p a {
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgb(68, 68, 68);
+    text-decoration: none;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 630px), print {
+    
+    /* Tablet Viewport: Show the tablet-desktop class, hide the mobile class */
+    .tablet-desktop {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+    
+    /* Tablet Viewport: Style rule for header */
+    header {
+        width: 45%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        padding-bottom: 2%;
+    }
+    
+    /* Tablet Viewport: Style rules for nav area */
+    nav li {
+        border-top: none;
+        display: inline-block;
+        border-right: 1px solid #fff;
+    }
+    
+    nav li:last-child {
+        border-right: none;
+    }
+    
+    nav li a {
+        padding: 0.1em 0.75em;
+    }
+    
+    /* Tablet Viewport: Style rules for main content area */
+    main ul {
+        margin: 0 0 4% 10%;
+    }
+
+    .frame {
+        font-size: 1.5em;
+        font-weight: bold;
+        font-family: 'Fjalla One', sans-serif;
+        color: #ffffff;
+    }
+
+    .frame {
+        text-align: center;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        grid-gap: 20px;
+    }
+
+    .pic-text {
+        font-size: 1em;
+        padding: 10px;
+    }
+
+    aside {
+        text-align: center;
+        width: 100%;
+        margin: 0 auto;
+        color: rgb(255, 211, 16);
+        background-color: rgb(0, 0, 0);
+        padding: 1%;
+        border-radius: 30px 30px 30px;
+    }
+
+    aside h2 {
+        font-size: 1.15em;
+        font-weight: bold;
+        font-style: italic;
+    }
+
+    aside p {
+        font-style: italic;
+        color: white;
+    }
+
+    .grid-item4 {
+        grid-column: 1/ span 3;
+    }
+
+    /* Style rules for table */
+    table {
+        border: 1px solid #000;
+        border-collapse: collapse;
+        margin: 0 auto;
+        width: 95%;
+        padding-top: 10px;
+        margin-bottom: 2%;
+    }
+
+    caption {
+        color: rgb(255, 233, 37);
+        background-color: rgb(0, 0, 0);
+        font-weight: bold;
+        font-size: 1.5em;
+        padding: 1%;
+    }
+
+    th, td {
+        border: 1px solid #000;
+        padding: 2%;
+    }
+
+    th {
+        background-color: #fff;
+        color: #000;
+        font-size: 1em;
+    }
+
+    tr:nth-child(odd) {
+        color:rgb(0, 0, 0);
+        background-color:rgb(255, 211, 16);
+    }
+
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1015px), print {
+    
+    /* Desktop Viewport: Style rule for header */
+    header {
+        width: 14%;
+        float: left;
+        padding-bottom: 0;
+    }
+    
+    /* Desktop Viewport: Style rules for nav area */
+    nav {
+        float: right;
+        width: 50%;
+        margin: 4em 1em 0 0;
+    }
+
+    nav ul {
+        text-align: center;
+    }
+    
+    nav li {
+        border: none;
+    }
+
+    nav li a {
+        padding: 0.5em 1em;
+    }
+
+    nav li a.active {
+        border-bottom: 2px solid white;
+    }
+    
+    nav li a:hover:not(.active) {
+        color:rgb(255, 211, 16);
+        text-shadow: 3px 3px 6px rgb(196, 196, 196);
+        background-color: white;
+        border-radius: 30px 30px 30px;
+    }
+
+    .frame {
+        clear: left;
+        font-size: 1.5em;
+        font-weight: bold;
+        font-family: 'Fjalla One', sans-serif;
+        color: #ffffff;
+    }
+
+    .frame {
+        text-align: center;
+    }
+
+    /* Desktop Viewport: Style Rules for main content */
+    main {
+        clear: left;
+    }
+
+    /*Desktop Viewport: Style rules for form elements */
+    form {
+        width: auto;
+    }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-gap: 15px;
+    }
+
+    .btn {
+        grid-column: 1 / span 3;
+    }
+    
+}
